@@ -1,0 +1,32 @@
+[project]
+name = "iot-multiclass-study"
+version = "0.1.0"
+description = "Machine learning pipeline for IoT intrusion detection multiclass experiments."
+requires-python = ">=3.11"
+dependencies = [
+    "imbalanced-learn>=0.14",
+    "matplotlib>=3.8",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "seaborn>=0.13",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+xgboost = [
+    "xgboost>=2.0",
+]
+blackwell = [
+    "torch>=2.6",
+    "xgboost>=2.0",
+    "lightgbm>=4.0",
+    "optuna>=4.0",
+    "pytorch-tabular>=1.1",
+    "requests>=2.32",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

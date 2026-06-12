@@ -1,0 +1,7 @@
+from: markdown+fenced_divs+raw_tex
+to: docx
+standalone: true
+resource-path:
+  - .
+  - docs
+reference-doc: C:/Users/tlx/OneDrive/Desktop/wenjian/蜜罐生成/设计文档-基于分布式协同与智能体诱捕的高校网络蜜罐系统.docx

@@ -1,0 +1,12 @@
+.claude/
+.pt_tmp/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+2026期末试题一/
+lightning_logs/
+outputs*/
+tmp_run_logs/
+tmp_*.png
+
